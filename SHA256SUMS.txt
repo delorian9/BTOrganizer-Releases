@@ -1,2 +1,2 @@
-f4c2d02db310f621d6a747a80de1297c78b71372c646673787dac8e42c0fe8d4  BTOrganizer-2.0-Setup.exe
+24e0fe1a68b74fb1bbaa981ad9cf49c311d0f94231081223e7c821a94c607a47  BTOrganizer-2.0-Setup.exe
 d1867de2de37b817d21cad5df5884e03cb58056e56e83ab9fd1ff99ac19ae14d  BTOrganizerV2.0.exe

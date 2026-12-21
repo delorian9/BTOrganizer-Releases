@@ -8,19 +8,27 @@
     "bytes": 94706524,
     "sha256": "d1867de2de37b817d21cad5df5884e03cb58056e56e83ab9fd1ff99ac19ae14d"
   },
-  "requires_existing_model_package": "BTOrganizer 2.0 installer model and licenses",
   "checks": {
     "template_migration_tests": 4,
     "application_regression_tests": 35,
     "native_excel_templates": 4,
     "visually_reviewed_pdf_pages": 26,
     "embedded_templates_verified": 7,
-    "frozen_onnx_inference": "synthetic model and image; 1 analysed, zero errors, exit 0"
+    "frozen_onnx_inference": "synthetic model and image; 1 analysed, zero errors, exit 0",
+    "final_installer_payload_files_verified": 168,
+    "production_model_inference": "final extracted EXE and included real model, synthetic image: 1 analysed, zero errors"
   },
   "templates": {
     "GlownyDach.xlsx": "4b684f570b57b259557559598e6760656f5e9dab1e0f3687f836c0b5b1095dfd",
     "GlownyNaszawieza.xlsx": "3a05ffbdf839dbfd0af1ff1fc8648ca946d1a07e067794bff313a9a011498426",
     "OkresowyDach.xlsx": "3c761e019613066bd36f356bc604ce4889053106fcda139907e1314ffffc4f08",
     "OkresowyNaszawieza.xlsx": "0f227e00206caa0792016e67347f3e1ecbdba4e2f322657946b86e62ac6cd1d5"
+  },
+  "distribution": "complete_installer_with_model",
+  "installer": {
+    "name": "BTOrganizer-2.0-Setup.exe",
+    "bytes": 438723314,
+    "sha256": "24e0fe1a68b74fb1bbaa981ad9cf49c311d0f94231081223e7c821a94c607a47",
+    "model_included": true
   }
 }

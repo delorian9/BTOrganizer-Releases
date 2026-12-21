@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "source_commit": "0cd87f54692e03bc037893b6093b7b199b28d388",
-  "application_source_commit": "f59b81afd30c4c195aac6aa39edf75099321ff5a",
+  "source_commit": "4d68f17",
+  "application_source_commit": "b92801cbf4b7feec604bd1fe938e9dfebdd27376",
   "model_sha256": "d2fea492368de11a297f0487166029b8c91fb77024ddd0ceb99ae14bbb18e641",
   "model_variant": "verified-only partial SigLIP2 fine-tune, checkpoint 10",
   "default_sort_threshold": 0.95,
@@ -11,28 +11,76 @@
   "application_and_ml_tests_passed": 83,
   "files": {
     "BTOrganizerV2.0.exe": {
-      "bytes": 80438780,
-      "sha256": "25425754e99b9fbd75c49c528b32bc247189c45c1b28670a85bfe08187721ae1"
+      "bytes": 94706524,
+      "sha256": "d1867de2de37b817d21cad5df5884e03cb58056e56e83ab9fd1ff99ac19ae14d"
     },
     "build-dependencies.json": {
-      "bytes": 7039,
-      "sha256": "b6d2d2c901dbcb64529c53fd356dcb64f66b8ce3368e2fa31cdd1e95e2a1df12"
+      "bytes": 9447,
+      "sha256": "34fe3d6c64f7314ec85e6a4928580b56febe4946f589332923772289554ea5c6"
     },
     "build-environment-lock.txt": {
-      "bytes": 386,
-      "sha256": "9720c114afeaebfed8b4d8901d36feceeda9597965b2c2ada51558b4ce4aae23"
+      "bytes": 749,
+      "sha256": "307567a802056cb547761d9a98f5e01b78b85c7955ee66ba99a3c1e33eba8bfa"
     },
     "licenses/altgraph/1-LICENSE": {
       "bytes": 1002,
       "sha256": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46"
     },
+    "licenses/altgraph/current-1-LICENSE": {
+      "bytes": 1002,
+      "sha256": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46"
+    },
+    "licenses/certifi/current-4-LICENSE": {
+      "bytes": 989,
+      "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+    },
+    "licenses/cffi/current-7-LICENSE": {
+      "bytes": 1123,
+      "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+    },
+    "licenses/charset-normalizer/current-6-LICENSE": {
+      "bytes": 1092,
+      "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+    },
+    "licenses/colorama/current-4-LICENSE.txt": {
+      "bytes": 1491,
+      "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+    },
     "licenses/coloredlogs/2-LICENSE.txt": {
       "bytes": 1056,
       "sha256": "0bef4ffb1855b65570304f2018c6d44e4bab97bd5df8716ecd7800014d717267"
     },
+    "licenses/coloredlogs/current-2-LICENSE.txt": {
+      "bytes": 1056,
+      "sha256": "0bef4ffb1855b65570304f2018c6d44e4bab97bd5df8716ecd7800014d717267"
+    },
+    "licenses/contourpy/current-1-LICENSE": {
+      "bytes": 1563,
+      "sha256": "8553102e03001dd966278098cc027d0683c412b34ea141351b060be4330f39a9"
+    },
     "licenses/CPYTHON-LICENSE.txt": {
       "bytes": 33861,
       "sha256": "62bec384df47b0328307db41455ff6ea2559e5546b394ac69148561b21703120"
+    },
+    "licenses/cryptography/current-4-LICENSE": {
+      "bytes": 197,
+      "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+    },
+    "licenses/cryptography/current-5-LICENSE.APACHE": {
+      "bytes": 11360,
+      "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+    },
+    "licenses/cryptography/current-6-LICENSE.BSD": {
+      "bytes": 1532,
+      "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+    },
+    "licenses/cycler/current-1-LICENSE": {
+      "bytes": 1497,
+      "sha256": "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408"
+    },
+    "licenses/defusedxml/current-1-LICENSE": {
+      "bytes": 2409,
+      "sha256": "b80ce9da8c42a1f91079627fbbe2bf27210ae108a0ffe5f077d5b08e076c24c8"
     },
     "licenses/et_xmlfile/2-LICENCE.python": {
       "bytes": 14688,
@@ -41,6 +89,10 @@
     "licenses/et_xmlfile/3-LICENCE.rst": {
       "bytes": 1131,
       "sha256": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+    },
+    "licenses/flatbuffers/current-4-LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "licenses/flatbuffers/LICENSE.txt": {
       "bytes": 11358,
@@ -54,11 +106,47 @@
       "bytes": 1056,
       "sha256": "4ac48f4117809f2734066150450f120b3bb110ac1d3b32170795e0560dbbc1f5"
     },
+    "licenses/humanfriendly/current-2-LICENSE.txt": {
+      "bytes": 1056,
+      "sha256": "4ac48f4117809f2734066150450f120b3bb110ac1d3b32170795e0560dbbc1f5"
+    },
+    "licenses/idna/current-4-LICENSE.md": {
+      "bytes": 1541,
+      "sha256": "b7a336abf3b04e180ec065cdd16e705d079e1cc7a14f910aa6e9187f36b9cd87"
+    },
     "licenses/INNO-SETUP-LICENSE.txt": {
       "bytes": 1521,
       "sha256": "2e5346868c2a18434489824e11d65c3031620f792fefc415d05f19cd441abf5c"
     },
+    "licenses/Jinja2/current-5-LICENSE.txt": {
+      "bytes": 1475,
+      "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+    },
+    "licenses/kiwisolver/current-4-LICENSE": {
+      "bytes": 3360,
+      "sha256": "b24c2bf6185f31a124ad6bacccae3071bdc7ad7882de00b00110aa62abb76a15"
+    },
+    "licenses/MarkupSafe/current-4-LICENSE.txt": {
+      "bytes": 1503,
+      "sha256": "4631ec0db5fd90a547e336817264c6798214338146f8ac94b4a57f96ee8c9ec4"
+    },
+    "licenses/matplotlib/current-2-LICENSE": {
+      "bytes": 40129,
+      "sha256": "dbb9ad7495a83b0f2f48c94b06e23020587d82f8d1492dcb717fb1ebc2f86c18"
+    },
+    "licenses/matplotlib/current-367-LICENSE_DEJAVU": {
+      "bytes": 4816,
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    "licenses/matplotlib/current-368-LICENSE_STIX": {
+      "bytes": 5476,
+      "sha256": "bab3d31dfef07f483624f2f65f2711e76065b8e7273278b1c071ede1041c9959"
+    },
     "licenses/mpmath/1-LICENSE": {
+      "bytes": 1537,
+      "sha256": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
+    },
+    "licenses/mpmath/current-1-LICENSE": {
       "bytes": 1537,
       "sha256": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
     },
@@ -138,7 +226,87 @@
       "bytes": 45831,
       "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
     },
+    "licenses/numpy/current-10-COPYING": {
+      "bytes": 704,
+      "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+    },
+    "licenses/numpy/current-1006-LICENSE.md": {
+      "bytes": 3582,
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+    },
+    "licenses/numpy/current-11-LICENSE": {
+      "bytes": 21155,
+      "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+    },
+    "licenses/numpy/current-13-LICENSE.md": {
+      "bytes": 1542,
+      "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+    },
+    "licenses/numpy/current-14-LICENSE": {
+      "bytes": 1573,
+      "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+    },
+    "licenses/numpy/current-15-LICENSE.md": {
+      "bytes": 1523,
+      "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+    },
+    "licenses/numpy/current-155-LICENSE.txt": {
+      "bytes": 1039,
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+    },
+    "licenses/numpy/current-16-LICENSE.txt": {
+      "bytes": 2314,
+      "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+    },
+    "licenses/numpy/current-17-LICENSE": {
+      "bytes": 1616,
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+    },
+    "licenses/numpy/current-18-LICENSE.md": {
+      "bytes": 3582,
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+    },
+    "licenses/numpy/current-19-LICENSE.md": {
+      "bytes": 2805,
+      "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+    },
+    "licenses/numpy/current-20-LICENSE.md": {
+      "bytes": 2986,
+      "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+    },
+    "licenses/numpy/current-21-LICENSE.md": {
+      "bytes": 1176,
+      "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+    },
+    "licenses/numpy/current-22-LICENSE.md": {
+      "bytes": 1540,
+      "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+    },
+    "licenses/numpy/current-23-LICENSE.md": {
+      "bytes": 1253,
+      "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+    },
+    "licenses/numpy/current-24-LICENSE.md": {
+      "bytes": 340,
+      "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+    },
+    "licenses/numpy/current-8-LICENSE.txt": {
+      "bytes": 45831,
+      "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+    },
+    "licenses/numpy/current-896-LICENSE": {
+      "bytes": 1616,
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+    },
+    "licenses/numpy/current-9-LICENSE.txt": {
+      "bytes": 1039,
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+    },
     "licenses/onnxruntime/8-LICENSE": {
+      "bytes": 1094,
+      "sha256": "c250d6278f0b47a6439fb7592b08b58a55eb9f535aa49a1db63211c3f982b674"
+    },
+    "licenses/onnxruntime/current-8-LICENSE": {
       "bytes": 1094,
       "sha256": "c250d6278f0b47a6439fb7592b08b58a55eb9f535aa49a1db63211c3f982b674"
     },
@@ -158,11 +326,31 @@
       "bytes": 1344,
       "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
     },
+    "licenses/packaging/current-1-LICENSE": {
+      "bytes": 197,
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+    },
+    "licenses/packaging/current-2-LICENSE.APACHE": {
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "licenses/packaging/current-3-LICENSE.BSD": {
+      "bytes": 1344,
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+    },
     "licenses/pefile/9-LICENSE": {
       "bytes": 1083,
       "sha256": "bfd4b5e4f8a99c961fd6f94d708e38396cc146bfe8fbc5d2a86e63aa29fb4208"
     },
+    "licenses/pefile/current-9-LICENSE": {
+      "bytes": 1083,
+      "sha256": "bfd4b5e4f8a99c961fd6f94d708e38396cc146bfe8fbc5d2a86e63aa29fb4208"
+    },
     "licenses/pillow/207-LICENSE": {
+      "bytes": 56937,
+      "sha256": "3c53812e2d263b505ba4a4f60a93d9637c2653e21260386515c72b5ccb58a89e"
+    },
+    "licenses/pillow/current-207-LICENSE": {
       "bytes": 56937,
       "sha256": "3c53812e2d263b505ba4a4f60a93d9637c2653e21260386515c72b5ccb58a89e"
     },
@@ -174,7 +362,15 @@
       "bytes": 1732,
       "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
     },
+    "licenses/pycparser/current-1-LICENSE": {
+      "bytes": 1543,
+      "sha256": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1"
+    },
     "licenses/pyinstaller/1084-COPYING.txt": {
+      "bytes": 32138,
+      "sha256": "dcf75fdb959db1e3b41c0f8505069d2ece781b5ec6b3d0a4d30975cfc6580245"
+    },
+    "licenses/pyinstaller/current-1084-COPYING.txt": {
       "bytes": 32138,
       "sha256": "dcf75fdb959db1e3b41c0f8505069d2ece781b5ec6b3d0a4d30975cfc6580245"
     },
@@ -182,9 +378,25 @@
       "bytes": 27666,
       "sha256": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0"
     },
+    "licenses/pyinstaller-hooks-contrib/current-1025-LICENSE": {
+      "bytes": 27666,
+      "sha256": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0"
+    },
+    "licenses/pyparsing/current-4-LICENSE": {
+      "bytes": 1023,
+      "sha256": "10d5120a16805804ffda8b688c220bfb4e8f39741b57320604d455a309e01972"
+    },
     "licenses/pyreadline3/5-LICENSE.md": {
       "bytes": 2250,
       "sha256": "8fc4d8de61b40533023b16e64528d13371a2e9c68677df79ed5e93ba570471bd"
+    },
+    "licenses/pyreadline3/current-5-LICENSE.md": {
+      "bytes": 2250,
+      "sha256": "8fc4d8de61b40533023b16e64528d13371a2e9c68677df79ed5e93ba570471bd"
+    },
+    "licenses/python-dateutil/current-38-LICENSE": {
+      "bytes": 2889,
+      "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
     },
     "licenses/pywin32/29-license.txt": {
       "bytes": 26925,
@@ -202,9 +414,37 @@
       "bytes": 1540,
       "sha256": "11d8462e134e8efe8f4bd52372292a72ff0b670753d2f49f71675eed0dbfd085"
     },
+    "licenses/pywin32/current-29-license.txt": {
+      "bytes": 26925,
+      "sha256": "5ea2f23c7f00c3006bacf267183e816d8d4b6dc95ea57a4ddb0ff81de6d8719e"
+    },
+    "licenses/pywin32/current-522-license.txt": {
+      "bytes": 1540,
+      "sha256": "11d8462e134e8efe8f4bd52372292a72ff0b670753d2f49f71675eed0dbfd085"
+    },
+    "licenses/pywin32/current-655-License.txt": {
+      "bytes": 1569,
+      "sha256": "c3bdfa1152a9b9d404ddc90b817e1b6945803879ac53a14d2dde30d677f883bd"
+    },
+    "licenses/pywin32/current-78-license.txt": {
+      "bytes": 1540,
+      "sha256": "11d8462e134e8efe8f4bd52372292a72ff0b670753d2f49f71675eed0dbfd085"
+    },
     "licenses/pywin32-ctypes/1-LICENSE.txt": {
       "bytes": 1644,
       "sha256": "dfa83b3e2709adfcdb838d9ad55823ca674abb780e60563d9dd9544ccbf785e9"
+    },
+    "licenses/pywin32-ctypes/current-1-LICENSE.txt": {
+      "bytes": 1644,
+      "sha256": "dfa83b3e2709adfcdb838d9ad55823ca674abb780e60563d9dd9544ccbf785e9"
+    },
+    "licenses/PyYAML/current-6-LICENSE": {
+      "bytes": 1101,
+      "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+    },
+    "licenses/requests/current-4-LICENSE": {
+      "bytes": 10142,
+      "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
     },
     "licenses/setuptools/10-LICENSE": {
       "bytes": 1023,
@@ -274,11 +514,107 @@
       "bytes": 18737,
       "sha256": "09c9bcea95ca086f8bc5bed174e40bc835b297d40fb5f86bbbb570fe0a5581a7"
     },
+    "licenses/setuptools/current-272-LICENSE": {
+      "bytes": 7634,
+      "sha256": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d"
+    },
+    "licenses/setuptools/current-290-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-307-LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "licenses/setuptools/current-339-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-34-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-352-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-359-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-365-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-371-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-400-LICENSE": {
+      "bytes": 1053,
+      "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+    },
+    "licenses/setuptools/current-416-LICENSE": {
+      "bytes": 197,
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+    },
+    "licenses/setuptools/current-417-LICENSE.APACHE": {
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "licenses/setuptools/current-418-LICENSE.BSD": {
+      "bytes": 1344,
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+    },
+    "licenses/setuptools/current-461-LICENSE": {
+      "bytes": 1089,
+      "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
+    },
+    "licenses/setuptools/current-480-LICENSE": {
+      "bytes": 1072,
+      "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe"
+    },
+    "licenses/setuptools/current-495-LICENSE": {
+      "bytes": 1130,
+      "sha256": "6163f7987dfb38d6bc320ce2b70b2f02b862bc41126516d552ef1cd43247e758"
+    },
+    "licenses/setuptools/current-529-LICENSE": {
+      "bytes": 13936,
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    },
+    "licenses/setuptools/current-535-LICENSE.txt": {
+      "bytes": 1107,
+      "sha256": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654"
+    },
+    "licenses/setuptools/current-597-LICENSE": {
+      "bytes": 1023,
+      "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+    },
+    "licenses/setuptools/current-676-NOTICE": {
+      "bytes": 493,
+      "sha256": "2dddf08818297a3b89d43d95ff659d8da85741108c9136dfa3a4d856c0623bd8"
+    },
+    "licenses/setuptools/current-684-NOTICE": {
+      "bytes": 18737,
+      "sha256": "09c9bcea95ca086f8bc5bed174e40bc835b297d40fb5f86bbbb570fe0a5581a7"
+    },
+    "licenses/six/current-2-LICENSE": {
+      "bytes": 1066,
+      "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+    },
     "licenses/sympy/10-LICENSE": {
       "bytes": 7885,
       "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
     },
     "licenses/sympy/1278-LICENSE.txt": {
+      "bytes": 1075,
+      "sha256": "007bc30a58fa40a996e772047120de4eaf31f5110e4f9c3b5f93fcdfbe2eaca1"
+    },
+    "licenses/sympy/current-10-LICENSE": {
+      "bytes": 7885,
+      "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+    },
+    "licenses/sympy/current-1278-LICENSE.txt": {
       "bytes": 1075,
       "sha256": "007bc30a58fa40a996e772047120de4eaf31f5110e4f9c3b5f93fcdfbe2eaca1"
     },
@@ -289,6 +625,30 @@
     "licenses/TK-LICENSE.txt": {
       "bytes": 2307,
       "sha256": "0d1e4405f6273f091732764ed89b57066be63ce64869be6c71ea337dc4f2f9b5"
+    },
+    "licenses/tornado/current-4-LICENSE": {
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "licenses/urllib3/current-4-LICENSE.txt": {
+      "bytes": 1093,
+      "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+    },
+    "licenses/wheel/current-2-LICENSE.txt": {
+      "bytes": 1107,
+      "sha256": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654"
+    },
+    "licenses/wheel/current-37-LICENSE": {
+      "bytes": 197,
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+    },
+    "licenses/wheel/current-38-LICENSE.APACHE": {
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "licenses/wheel/current-39-LICENSE.BSD": {
+      "bytes": 1344,
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
     },
     "model/APACHE-2.0.txt": {
       "bytes": 11358,
@@ -315,8 +675,13 @@
       "sha256": "26865cc4a3a6895a42089d1fc59db7826ef84b0787604cd4ba106eec8dc66526"
     },
     "README.md": {
-      "bytes": 1680,
-      "sha256": "8a237b8a3115c7233b1f0ca60ecc711c606ada9b88f4b075bf9a33de3c97c3cb"
+      "bytes": 3197,
+      "sha256": "92c34a565bf260710ef5e935c277a9ec93047a30230ddb2024ba4975a075df84"
     }
-  }
+  },
+  "update": "protocol-templates-2026-12-21",
+  "model_included": true,
+  "model_source_release": "v2.0",
+  "model_inference_check": "new frozen EXE, original production model, synthetic image: 1 analysed, no errors",
+  "installer_compiler": "Inno Setup 6.7.4, official signed distribution"
 }

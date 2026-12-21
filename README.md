@@ -2,15 +2,15 @@
 
 ## Aktualizacja protokołów - 21.12.2026
 
-Gotowy [BTOrganizerV2.0.exe](https://github.com/delorian9/BTOrganizer-Releases/releases/download/v2.0-templates-2026-12-21/BTOrganizerV2.0.exe) zawiera nowe cztery szablony przeglądów, listę TAK/NIE bez automatycznej odpowiedzi i poprawkę migracji kopii szablonów w AppData z backupem. [Szczegóły wydania](https://github.com/delorian9/BTOrganizer-Releases/releases/tag/v2.0-templates-2026-12-21).
+Pobierz kompletny [instalator BTOrganizer 2.0 z modelem i nowymi szablonami](https://github.com/delorian9/BTOrganizer-Releases/releases/download/v2.0-templates-2026-12-21/BTOrganizer-2.0-Setup.exe). Zawiera program, lokalny model ML, licencje oraz cztery zaktualizowane szablony przeglądów. [Szczegóły wydania](https://github.com/delorian9/BTOrganizer-Releases/releases/tag/v2.0-templates-2026-12-21).
 
-Zamknij program i zastąp plik `BTOrganizerV2.0.exe` w katalogu istniejącej instalacji 2.0 (domyślnie `%LOCALAPPDATA%\Programs\BTOrganizer`). Zachowaj katalogi `model` i `licenses`. Przy pierwszej instalacji użyj instalatora 2.0 z modelem poniżej, a następnie zastąp EXE. Aktualizacja nie zawiera ponownie modelu ML. Excel musi być zainstalowany do generowania protokołów. Sumę nowego EXE zawiera `SHA256SUMS.txt`; manifest aktualizacji: `template-update-manifest.json`.
+Zamknij program i uruchom nowy instalator. Obsługuje pierwszą instalację i aktualizację; nie trzeba pobierać poprzedniego wydania ani osobno podmieniać EXE. Domyślna lokalizacja to `%LOCALAPPDATA%\Programs\BTOrganizer`. Excel musi być zainstalowany do generowania protokołów. Nowe szablony mają listę TAK/NIE z pustą odpowiedzią domyślną; kopie w AppData są aktualizowane z backupem. Sumy instalatora i dodatkowego samodzielnego EXE są w pliku `SHA256SUMS.txt` dołączonym do wydania, a pełna zawartość pakietu w `release-manifest.json`.
 
 Program do automatyzacji przygotowywania dokumentacji przeglądów BT.
 
 ## Pobieranie
 
-Pobierz [instalator BTOrganizer 2.0 z modelem](https://github.com/delorian9/BTOrganizer-Releases/releases/download/v2.0/BTOrganizer-2.0-Setup.exe) z [wydania 2.0](https://github.com/delorian9/BTOrganizer-Releases/releases/tag/v2.0). Instalator zawiera program, lokalny model sortowania zdjęć i licencje zależności. Nie wymaga instalacji Python ani pobierania modelu. System: Windows 10/11, 64 bit.
+Pobierz [najnowszy instalator BTOrganizer 2.0 z modelem](https://github.com/delorian9/BTOrganizer-Releases/releases/download/v2.0-templates-2026-12-21/BTOrganizer-2.0-Setup.exe) z [najnowszego wydania](https://github.com/delorian9/BTOrganizer-Releases/releases/latest). Instalator zawiera program, lokalny model sortowania zdjęć i licencje zależności. Nie wymaga instalacji Python ani pobierania modelu. System: Windows 10/11, 64 bit.
 
 Instalacja odbywa się dla bieżącego użytkownika. Dane aplikacji, licencja i szablony pozostają w AppData po odinstalowaniu. Sumę kontrolną instalatora podaje plik `SHA256SUMS.txt` dołączony do wydania.
 
