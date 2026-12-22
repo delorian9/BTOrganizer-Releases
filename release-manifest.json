@@ -1,22 +1,21 @@
 {
-  "version": "2.0",
-  "source_commit": "4d68f17",
-  "application_source_commit": "b92801cbf4b7feec604bd1fe938e9dfebdd27376",
+  "version": "2.0.1",
+  "source_commit": "b59b4c3c59cacb45dff275d867db99ae31ad1c7d",
+  "application_source_commit": "b59b4c3c59cacb45dff275d867db99ae31ad1c7d",
   "model_sha256": "d2fea492368de11a297f0487166029b8c91fb77024ddd0ceb99ae14bbb18e641",
   "model_variant": "verified-only partial SigLIP2 fine-tune, checkpoint 10",
   "default_sort_threshold": 0.95,
   "default_debounce_seconds": 2,
   "threshold_source": "application_settings",
   "verified_evaluation_images": 776,
-  "application_and_ml_tests_passed": 83,
   "files": {
     "BTOrganizerV2.0.exe": {
-      "bytes": 94706524,
-      "sha256": "d1867de2de37b817d21cad5df5884e03cb58056e56e83ab9fd1ff99ac19ae14d"
+      "bytes": 97609107,
+      "sha256": "f7c01d04ec67173607e0da42bb49ba37a5f200a6380dad452fb83bc3d36bbfe9"
     },
     "build-dependencies.json": {
-      "bytes": 9447,
-      "sha256": "34fe3d6c64f7314ec85e6a4928580b56febe4946f589332923772289554ea5c6"
+      "bytes": 9451,
+      "sha256": "d2efc35973d265783e7db856a7109f543d03556376483e1788e8121e7f6c7f90"
     },
     "build-environment-lock.txt": {
       "bytes": 749,
@@ -675,13 +674,20 @@
       "sha256": "26865cc4a3a6895a42089d1fc59db7826ef84b0787604cd4ba106eec8dc66526"
     },
     "README.md": {
-      "bytes": 3197,
-      "sha256": "92c34a565bf260710ef5e935c277a9ec93047a30230ddb2024ba4975a075df84"
+      "bytes": 3363,
+      "sha256": "f23364987bca3f8f9ff286952b5655817388e73c43d96c97fdb5427fa1b713ee"
     }
   },
-  "update": "protocol-templates-2026-12-21",
+  "update": "protocol-templates-2026-12-22",
   "model_included": true,
   "model_source_release": "v2.0",
-  "model_inference_check": "new frozen EXE, original production model, synthetic image: 1 analysed, no errors",
-  "installer_compiler": "Inno Setup 6.7.4, official signed distribution"
+  "installer_compiler": "Inno Setup 6.7.4, official signed distribution",
+  "protocol_revision": "2026-12-22",
+  "source_repository": "delorian9/BTOrganizer",
+  "checks": {
+    "template_migration_tests": 6,
+    "application_regression_tests": 35,
+    "native_excel_templates": 4,
+    "embedded_templates_verified": 7
+  }
 }

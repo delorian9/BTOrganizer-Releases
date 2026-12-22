@@ -1,34 +1,34 @@
 {
-  "update": "protocol-templates-2026-12-21",
-  "application_version": "2.0",
+  "update": "protocol-templates-2026-12-22",
+  "application_version": "2.0.1",
+  "protocol_revision": "2026-12-22",
   "source_repository": "delorian9/BTOrganizer",
-  "application_source_commit": "b92801cbf4b7feec604bd1fe938e9dfebdd27376",
+  "application_source_commit": "b59b4c3c59cacb45dff275d867db99ae31ad1c7d",
   "exe": {
     "name": "BTOrganizerV2.0.exe",
-    "bytes": 94706524,
-    "sha256": "d1867de2de37b817d21cad5df5884e03cb58056e56e83ab9fd1ff99ac19ae14d"
+    "bytes": 97609107,
+    "sha256": "f7c01d04ec67173607e0da42bb49ba37a5f200a6380dad452fb83bc3d36bbfe9"
+  },
+  "installer": {
+    "name": "BTOrganizer-2.0.1-Setup.exe",
+    "bytes": 441569104,
+    "sha256": "7d22e9adb2e8cf6e2fac09fe631d4a566caea734bf52f66e26a48bfbaef37cbf",
+    "model_included": true
   },
   "checks": {
-    "template_migration_tests": 4,
+    "template_migration_tests": 6,
     "application_regression_tests": 35,
     "native_excel_templates": 4,
-    "visually_reviewed_pdf_pages": 26,
     "embedded_templates_verified": 7,
-    "frozen_onnx_inference": "synthetic model and image; 1 analysed, zero errors, exit 0",
     "final_installer_payload_files_verified": 168,
-    "production_model_inference": "final extracted EXE and included real model, synthetic image: 1 analysed, zero errors"
+    "supplied_templates_byte_identical": 4,
+    "production_model_inference": "Extracted final EXE and included production ONNX model: 1 synthetic image analysed, zero errors, exit 0"
   },
   "templates": {
-    "GlownyDach.xlsx": "4b684f570b57b259557559598e6760656f5e9dab1e0f3687f836c0b5b1095dfd",
-    "GlownyNaszawieza.xlsx": "3a05ffbdf839dbfd0af1ff1fc8648ca946d1a07e067794bff313a9a011498426",
-    "OkresowyDach.xlsx": "3c761e019613066bd36f356bc604ce4889053106fcda139907e1314ffffc4f08",
-    "OkresowyNaszawieza.xlsx": "0f227e00206caa0792016e67347f3e1ecbdba4e2f322657946b86e62ac6cd1d5"
+    "GlownyDach.xlsx": "645e04d707909b7044a0a0e473acd717b86837779ec81f7c870dd46fb8f305c5",
+    "GlownyNaszawieza.xlsx": "0ae2876453c215d4c4c9b2cbd36fe69690a441cd379815d8b870b4951b0a48ec",
+    "OkresowyDach.xlsx": "6f79556c52532bdca39a19d0c7a5997619e56962768cc8944f67bdb1976ca0db",
+    "OkresowyNaszawieza.xlsx": "5eaa29b11861115c610642d7830b8534d3cb7d16d4b2f0230498ff415d4a52ab"
   },
-  "distribution": "complete_installer_with_model",
-  "installer": {
-    "name": "BTOrganizer-2.0-Setup.exe",
-    "bytes": 438723314,
-    "sha256": "24e0fe1a68b74fb1bbaa981ad9cf49c311d0f94231081223e7c821a94c607a47",
-    "model_included": true
-  }
+  "distribution": "complete_installer_with_model"
 }
